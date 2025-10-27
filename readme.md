@@ -73,6 +73,5 @@ El usuario interactúa por consola ingresando opciones y completando formularios
 3. Selecciona `1` para dar de alta un alumno y sigue las instrucciones.
 4. Usa `4` → `1` para listar alumnos aprobados (promedio >= 70).
 
-## Contacto
 
-Proyecto realizado como parte de actividades del curso Estructuras de Datos.
+-Proyecto realizado como parte de actividades del curso Estructuras de Datos.
